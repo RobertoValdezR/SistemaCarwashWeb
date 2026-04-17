@@ -1,0 +1,6 @@
+@SistemaCarwashWeb_HostAddress = http://localhost:5260
+
+GET {{SistemaCarwashWeb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
