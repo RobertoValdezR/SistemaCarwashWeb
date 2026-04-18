@@ -70,6 +70,7 @@ builder.Services.AddCors(options =>
 builder.Services.AddScoped<ConexionDB>();
 builder.Services.AddScoped<AuthHelper>();
 builder.Services.AddScoped<AuthService>();
+builder.Services.AddScoped<ClienteService>();
 
 var app = builder.Build();
 
